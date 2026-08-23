@@ -1,0 +1,2 @@
+source /home/luciano/Documents/Aquabot/ESP32/build/gdbinit/symbols
+source /home/luciano/Documents/Aquabot/ESP32/build/gdbinit/connect
