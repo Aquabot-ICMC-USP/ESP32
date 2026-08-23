@@ -1,3 +1,6 @@
+# ESP-IDF VSCode Setup Tutorial
+https://www.youtube.com/watch?v=y2pIqbZa-iA
+
 # LoraGPSSender
 
 ESP-IDF port of the original Arduino sketch: reads a NEO-M9N GPS over UART,
