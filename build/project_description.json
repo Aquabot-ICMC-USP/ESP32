@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "LoraGPSSender",
-    "project_version":    "8a38e98",
+    "project_version":    "270855c-dirty",
     "project_path":       "/home/luciano/Documents/Aquabot/ESP32",
     "idf_path":           "/home/luciano/.espressif/v6.1-beta1/esp-idf",
     "build_dir":          "/home/luciano/Documents/Aquabot/ESP32/build",
@@ -21,12 +21,12 @@
     "monitor_toolprefix": "xtensa-esp32-elf-",
     "c_compiler":         "/home/luciano/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc",
     "config_environment" : {
-        "COMPONENT_KCONFIGS" : "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/efuse/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_common/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_dma/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_gpio/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_uart/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hw_support/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_libc/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_mm/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_partition/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_pm/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_psram/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_ringbuf/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_rom/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_security/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_stdio/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_system/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_timer/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/freertos/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/hal/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/heap/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/log/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/mbedtls/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/pthread/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/soc/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/Kconfig",
+        "COMPONENT_KCONFIGS" : "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/efuse/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_common/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_dma/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_gpio/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdmmc/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_spi/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_uart/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_usb_serial_jtag/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hw_support/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_libc/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_mm/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_partition/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_pm/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_psram/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_ringbuf/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_rom/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_security/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_stdio/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_system/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_timer/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/freertos/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/hal/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/heap/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/log/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/mbedtls/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/pthread/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/soc/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/vfs/Kconfig;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling/Kconfig",
         "COMPONENT_KCONFIGS_PROJBUILD" : "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/app_update/Kconfig.projbuild;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/bootloader/Kconfig.projbuild;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_app_format/Kconfig.projbuild;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_rom/Kconfig.projbuild;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esptool_py/Kconfig.projbuild;/home/luciano/.espressif/v6.1-beta1/esp-idf/components/partition_table/Kconfig.projbuild"
     },
     "common_component_reqs": [ "cxx", "esp_libc", "freertos", "esp_hw_support", "heap", "log", "soc", "hal", "esp_rom", "esp_common", "esp_system", "esp_stdio", "xtensa" ],
-    "build_components" : [ "app_update", "bootloader", "bootloader_support", "cxx", "efuse", "esp_app_format", "esp_blockdev", "esp_bootloader_format", "esp_common", "esp_driver_dma", "esp_driver_gpio", "esp_driver_uart", "esp_hal_ana_conv", "esp_hal_clock", "esp_hal_dma", "esp_hal_gpio", "esp_hal_gpspi", "esp_hal_i2s", "esp_hal_mspi", "esp_hal_pmu", "esp_hal_regi2c", "esp_hal_rtc_timer", "esp_hal_security", "esp_hal_systimer", "esp_hal_timg", "esp_hal_touch_sens", "esp_hal_uart", "esp_hal_usb", "esp_hal_wdt", "esp_hw_support", "esp_libc", "esp_mm", "esp_partition", "esp_pm", "esp_psram", "esp_ringbuf", "esp_rom", "esp_security", "esp_stdio", "esp_system", "esp_timer", "esp_usb_cdc_rom_console", "esptool_py", "freertos", "gps", "hal", "heap", "log", "lora", "main", "mbedtls", "partition_table", "pthread", "soc", "spi_flash", "xtensa", "" ],
-    "build_component_paths" : [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/app_update", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/bootloader", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/bootloader_support", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/cxx", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/efuse", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_app_format", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_blockdev", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_bootloader_format", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_common", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_dma", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_gpio", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_uart", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_ana_conv", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_clock", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_dma", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_gpio", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_gpspi", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_i2s", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_mspi", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_pmu", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_regi2c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_rtc_timer", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_security", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_systimer", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_timg", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_touch_sens", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_uart", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_usb", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_wdt", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hw_support", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_libc", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_mm", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_partition", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_pm", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_psram", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_ringbuf", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_rom", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_security", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_stdio", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_system", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_timer", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_usb_cdc_rom_console", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esptool_py", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/freertos", "/home/luciano/Documents/Aquabot/ESP32/components/gps", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/hal", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/heap", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/log", "/home/luciano/Documents/Aquabot/ESP32/components/lora", "/home/luciano/Documents/Aquabot/ESP32/main", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/mbedtls", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/partition_table", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/pthread", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/soc", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/xtensa", "" ],
+    "build_components" : [ "app_update", "bootloader", "bootloader_support", "cxx", "datalog", "efuse", "esp_app_format", "esp_blockdev", "esp_bootloader_format", "esp_common", "esp_driver_dma", "esp_driver_gpio", "esp_driver_sd_intf", "esp_driver_sdmmc", "esp_driver_sdspi", "esp_driver_spi", "esp_driver_uart", "esp_driver_usb_serial_jtag", "esp_hal_ana_conv", "esp_hal_clock", "esp_hal_dma", "esp_hal_gpio", "esp_hal_gpspi", "esp_hal_i2s", "esp_hal_mspi", "esp_hal_pmu", "esp_hal_regi2c", "esp_hal_rtc_timer", "esp_hal_sd", "esp_hal_security", "esp_hal_systimer", "esp_hal_timg", "esp_hal_touch_sens", "esp_hal_uart", "esp_hal_usb", "esp_hal_wdt", "esp_hw_support", "esp_libc", "esp_mm", "esp_partition", "esp_pm", "esp_psram", "esp_ringbuf", "esp_rom", "esp_security", "esp_stdio", "esp_system", "esp_timer", "esp_usb_cdc_rom_console", "esptool_py", "fatfs", "freertos", "gps", "hal", "heap", "log", "lora", "main", "mbedtls", "partition_table", "pthread", "sdmmc", "soc", "spi_flash", "vfs", "wear_levelling", "xtensa", "" ],
+    "build_component_paths" : [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/app_update", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/bootloader", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/bootloader_support", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/cxx", "/home/luciano/Documents/Aquabot/ESP32/components/datalog", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/efuse", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_app_format", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_blockdev", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_bootloader_format", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_common", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_dma", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_gpio", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sd_intf", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdmmc", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdspi", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_spi", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_uart", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_usb_serial_jtag", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_ana_conv", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_clock", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_dma", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_gpio", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_gpspi", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_i2s", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_mspi", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_pmu", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_regi2c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_rtc_timer", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_sd", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_security", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_systimer", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_timg", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_touch_sens", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_uart", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_usb", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_wdt", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hw_support", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_libc", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_mm", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_partition", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_pm", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_psram", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_ringbuf", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_rom", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_security", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_stdio", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_system", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_timer", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_usb_cdc_rom_console", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esptool_py", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/freertos", "/home/luciano/Documents/Aquabot/ESP32/components/gps", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/hal", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/heap", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/log", "/home/luciano/Documents/Aquabot/ESP32/components/lora", "/home/luciano/Documents/Aquabot/ESP32/main", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/mbedtls", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/partition_table", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/pthread", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/soc", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/vfs", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/xtensa", "" ],
     "build_component_info" : {
         "app_update": {
             "alias": "idf::app_update",
@@ -87,6 +87,21 @@
             "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/cxx/libcxx.a",
             "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/cxx/cxx_exception_stubs.cpp", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/cxx/cxx_guards.cpp", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/cxx/cxx_init.cpp" ],
             "include_dirs": []
+        },
+        "datalog": {
+            "alias": "idf::datalog",
+            "target": "___idf_datalog",
+            "prefix": "idf",
+            "dir": "/home/luciano/Documents/Aquabot/ESP32/components/datalog",
+            "type": "LIBRARY",
+            "lib": "__idf_datalog",
+            "reqs": [ "vfs", "fatfs" ],
+            "priv_reqs": [],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/datalog/libdatalog.a",
+            "sources": [ "/home/luciano/Documents/Aquabot/ESP32/components/datalog/datalog.c" ],
+            "include_dirs": [ "include" ]
         },
         "efuse": {
             "alias": "idf::efuse",
@@ -193,6 +208,66 @@
             "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_gpio/src/gpio.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_gpio/src/gpio_glitch_filter_ops.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_gpio/src/rtc_io.c" ],
             "include_dirs": [ "include" ]
         },
+        "esp_driver_sd_intf": {
+            "alias": "idf::esp_driver_sd_intf",
+            "target": "___idf_esp_driver_sd_intf",
+            "prefix": "idf",
+            "dir": "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sd_intf",
+            "type": "LIBRARY",
+            "lib": "__idf_esp_driver_sd_intf",
+            "reqs": [],
+            "priv_reqs": [ "sdmmc" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_sd_intf/libesp_driver_sd_intf.a",
+            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sd_intf/sd_host.c" ],
+            "include_dirs": [ "include" ]
+        },
+        "esp_driver_sdmmc": {
+            "alias": "idf::esp_driver_sdmmc",
+            "target": "___idf_esp_driver_sdmmc",
+            "prefix": "idf",
+            "dir": "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdmmc",
+            "type": "LIBRARY",
+            "lib": "__idf_esp_driver_sdmmc",
+            "reqs": [ "esp_driver_sd_intf", "sdmmc" ],
+            "priv_reqs": [ "esp_timer", "esp_pm", "esp_mm", "esp_driver_gpio", "esp_hal_sd" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_sdmmc/libesp_driver_sdmmc.a",
+            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdmmc/legacy/src/sdmmc_transaction.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdmmc/legacy/src/sdmmc_host.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdmmc/src/sd_host_sdmmc.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdmmc/src/sd_trans_sdmmc.c" ],
+            "include_dirs": [ "include", "legacy/include" ]
+        },
+        "esp_driver_sdspi": {
+            "alias": "idf::esp_driver_sdspi",
+            "target": "___idf_esp_driver_sdspi",
+            "prefix": "idf",
+            "dir": "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdspi",
+            "type": "LIBRARY",
+            "lib": "__idf_esp_driver_sdspi",
+            "reqs": [ "sdmmc", "esp_driver_spi", "esp_driver_gpio" ],
+            "priv_reqs": [ "esp_timer", "esp_mm" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_sdspi/libesp_driver_sdspi.a",
+            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdspi/src/sdspi_crc.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdspi/src/sdspi_host.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_sdspi/src/sdspi_transaction.c" ],
+            "include_dirs": [ "include" ]
+        },
+        "esp_driver_spi": {
+            "alias": "idf::esp_driver_spi",
+            "target": "___idf_esp_driver_spi",
+            "prefix": "idf",
+            "dir": "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_spi",
+            "type": "LIBRARY",
+            "lib": "__idf_esp_driver_spi",
+            "reqs": [ "esp_pm", "esp_hal_gpspi", "esp_driver_dma" ],
+            "priv_reqs": [ "esp_timer", "esp_mm", "esp_driver_gpio", "spi_flash", "esp_psram" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_spi/libesp_driver_spi.a",
+            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_spi/src/gpspi/spi_common.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_spi/src/gpspi/spi_master.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_spi/src/gpspi/spi_slave.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_spi/src/gpspi/spi_dma.c" ],
+            "include_dirs": [ "include" ]
+        },
         "esp_driver_uart": {
             "alias": "idf::esp_driver_uart",
             "target": "___idf_esp_driver_uart",
@@ -205,7 +280,22 @@
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_uart/libesp_driver_uart.a",
-            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_uart/src/uart.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_uart/src/uart_wakeup.c" ],
+            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_uart/src/uart.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_uart/src/uart_wakeup.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_uart/src/uart_vfs.c" ],
+            "include_dirs": [ "include" ]
+        },
+        "esp_driver_usb_serial_jtag": {
+            "alias": "idf::esp_driver_usb_serial_jtag",
+            "target": "___idf_esp_driver_usb_serial_jtag",
+            "prefix": "idf",
+            "dir": "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_driver_usb_serial_jtag",
+            "type": "CONFIG_ONLY",
+            "lib": "__idf_esp_driver_usb_serial_jtag",
+            "reqs": [],
+            "priv_reqs": [ "esp_driver_gpio", "esp_ringbuf", "esp_pm", "esp_timer", "esp_hal_usb" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "",
+            "sources": [],
             "include_dirs": [ "include" ]
         },
         "esp_hal_ana_conv": {
@@ -356,6 +446,21 @@
             "managed_priv_reqs": [],
             "file": "",
             "sources": [],
+            "include_dirs": [ "include", "esp32/include" ]
+        },
+        "esp_hal_sd": {
+            "alias": "idf::esp_hal_sd",
+            "target": "___idf_esp_hal_sd",
+            "prefix": "idf",
+            "dir": "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_sd",
+            "type": "LIBRARY",
+            "lib": "__idf_esp_hal_sd",
+            "reqs": [ "soc", "hal" ],
+            "priv_reqs": [],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_hal_sd/libesp_hal_sd.a",
+            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_sd/sdmmc_hal.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_sd/esp32/sdmmc_periph.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_sd/sdio_slave_hal.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/esp_hal_sd/esp32/sdio_slave_periph.c" ],
             "include_dirs": [ "include", "esp32/include" ]
         },
         "esp_hal_security": {
@@ -673,6 +778,21 @@
             "sources": [],
             "include_dirs": []
         },
+        "fatfs": {
+            "alias": "idf::fatfs",
+            "target": "___idf_fatfs",
+            "prefix": "idf",
+            "dir": "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs",
+            "type": "LIBRARY",
+            "lib": "__idf_fatfs",
+            "reqs": [ "wear_levelling", "esp_blockdev", "sdmmc", "esp_driver_sdmmc", "esp_driver_sdspi" ],
+            "priv_reqs": [ "vfs", "esp_driver_gpio", "esptool_py" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/fatfs/libfatfs.a",
+            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/diskio/diskio.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/diskio/diskio_rawflash.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/diskio/diskio_wl.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/diskio/diskio_bdl.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/src/ff.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/src/ffunicode.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/port/freertos/ffsystem.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/diskio/diskio_sdmmc.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/vfs/vfs_fat.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/vfs/vfs_fat_sdmmc.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/vfs/vfs_fat_spiflash.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/fatfs/vfs/vfs_fat_bdl.c" ],
+            "include_dirs": [ "diskio", "src", "vfs" ]
+        },
         "freertos": {
             "alias": "idf::freertos",
             "target": "___idf_freertos",
@@ -770,7 +890,7 @@
             "dir": "/home/luciano/Documents/Aquabot/ESP32/main",
             "type": "LIBRARY",
             "lib": "__idf_main",
-            "reqs": [ "esp_timer", "gps", "lora" ],
+            "reqs": [ "esp_timer", "gps", "lora", "datalog" ],
             "priv_reqs": [],
             "managed_reqs": [],
             "managed_priv_reqs": [],
@@ -823,6 +943,21 @@
             "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/pthread/pthread.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/pthread/pthread_cond_var.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/pthread/pthread_local_storage.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/pthread/pthread_rwlock.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/pthread/pthread_semaphore.c" ],
             "include_dirs": [ "include" ]
         },
+        "sdmmc": {
+            "alias": "idf::sdmmc",
+            "target": "___idf_sdmmc",
+            "prefix": "idf",
+            "dir": "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc",
+            "type": "LIBRARY",
+            "lib": "__idf_sdmmc",
+            "reqs": [ "esp_blockdev", "esp_hal_sd" ],
+            "priv_reqs": [ "esp_timer", "esp_mm" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/sdmmc/libsdmmc.a",
+            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc/sdmmc_cmd.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc/sdmmc_common.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc/sdmmc_init.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc/sdmmc_mmc.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc/sdmmc_sd.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc/sdmmc_blockdev.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc/sd_pwr_ctrl/sd_pwr_ctrl.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/sdmmc/sdmmc_io.c" ],
+            "include_dirs": [ "include" ]
+        },
         "soc": {
             "alias": "idf::soc",
             "target": "___idf_soc",
@@ -851,6 +986,36 @@
             "managed_priv_reqs": [],
             "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/spi_flash/libspi_flash.a",
             "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/flash_brownout_hook.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_chip_drivers.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_chip_generic.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_chip_issi.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_chip_mxic.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_chip_gd.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_chip_winbond.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_chip_boya.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_chip_mxic_opi.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_chip_th.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/memspi_host_driver.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_blockdev.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/cache_utils.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/flash_mmap.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/flash_ops.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_wrap.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/esp_flash_api.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/esp_flash_spi_init.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_os_func_app.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/spi_flash/spi_flash_os_func_noos.c" ],
+            "include_dirs": [ "include" ]
+        },
+        "vfs": {
+            "alias": "idf::vfs",
+            "target": "___idf_vfs",
+            "prefix": "idf",
+            "dir": "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/vfs",
+            "type": "LIBRARY",
+            "lib": "__idf_vfs",
+            "reqs": [],
+            "priv_reqs": [ "esp_driver_uart", "esp_driver_usb_serial_jtag", "esp_usb_cdc_rom_console" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/vfs/libvfs.a",
+            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/vfs/vfs.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/vfs/vfs_calls.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/vfs/vfs_eventfd.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/vfs/vfs_semihost.c", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/vfs/nullfs.c" ],
+            "include_dirs": [ "include" ]
+        },
+        "wear_levelling": {
+            "alias": "idf::wear_levelling",
+            "target": "___idf_wear_levelling",
+            "prefix": "idf",
+            "dir": "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling",
+            "type": "LIBRARY",
+            "lib": "__idf_wear_levelling",
+            "reqs": [ "esp_partition", "esp_blockdev" ],
+            "priv_reqs": [ "spi_flash" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/wear_levelling/libwear_levelling.a",
+            "sources": [ "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling/Partition.cpp", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling/BDL_Access.cpp", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling/SPI_Flash.cpp", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling/WL_Ext_Perf.cpp", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling/WL_Ext_Safe.cpp", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling/WL_Flash.cpp", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling/crc32.cpp", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling/wear_levelling.cpp", "/home/luciano/.espressif/v6.1-beta1/esp-idf/components/wear_levelling/wl_blockdev.cpp" ],
             "include_dirs": [ "include" ]
         },
         "xtensa": {
@@ -2775,11 +2940,24 @@
             "dir": "/home/luciano/Documents/Aquabot/ESP32/main",
             "source": "project_components",
             "lib": "__idf_main",
-            "reqs": [ "esp_timer", "gps", "lora" ],
+            "reqs": [ "esp_timer", "gps", "lora", "datalog" ],
             "priv_reqs": [],
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "include_dirs": [ "." ]
+        },
+        "datalog": {
+            "alias": "idf::datalog",
+            "target": "___idf_datalog",
+            "prefix": "idf",
+            "dir": "/home/luciano/Documents/Aquabot/ESP32/components/datalog",
+            "source": "project_components",
+            "lib": "__idf_datalog",
+            "reqs": [ "vfs", "fatfs" ],
+            "priv_reqs": [],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "include_dirs": [ "include" ]
         },
         "gps": {
             "alias": "idf::gps",

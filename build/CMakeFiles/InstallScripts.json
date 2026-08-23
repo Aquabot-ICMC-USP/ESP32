@@ -80,6 +80,17 @@
 		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_uart/cmake_install.cmake",
 		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/gps/cmake_install.cmake",
 		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/lora/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_usb_serial_jtag/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/vfs/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/wear_levelling/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_hal_sd/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/sdmmc/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_sd_intf/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_sdmmc/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_spi/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/esp_driver_sdspi/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/fatfs/cmake_install.cmake",
+		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/datalog/cmake_install.cmake",
 		"/home/luciano/Documents/Aquabot/ESP32/build/esp-idf/main/cmake_install.cmake"
 	],
 	"Parallel" : false

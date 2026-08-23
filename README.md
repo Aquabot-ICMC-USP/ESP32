@@ -32,3 +32,41 @@ idf.py -p PORT flash monitor
 ```
 
 (To exit the serial monitor, type `Ctrl-]`.)
+
+## On-Flash Packet Logging
+
+Every sent LoRa packet is also appended to `packets.log` on a dedicated
+flash partition (`storage`, FAT + wear-leveling, 2MB — see `partitions.csv`
+and `components/datalog`), so the data survives power loss.
+
+### Reading the log
+
+The full log is dumped to the serial console on every boot, before normal
+GPS/LoRa operation starts:
+
+```
+source $HOME/.espressif/v6.1-beta1/esp-idf/export.sh
+idf.py -p PORT monitor
+```
+
+Reset/power-cycle the board while the monitor is open to see it. Each
+boot's entries are separated by a `----- BOOT -----` marker. To save the
+dump to a file instead of just watching it scroll by:
+
+```
+idf.py -p PORT monitor | tee ~/aquabot_log.txt
+```
+
+### Resetting the log
+
+Logging stops (with a one-time warning) once the `storage` partition fills
+(~2-3 days of continuous logging). To wipe just the log between missions,
+without reflashing the app:
+
+```
+source $HOME/.espressif/v6.1-beta1/esp-idf/export.sh
+python $IDF_PATH/components/partition_table/parttool.py -p PORT erase_partition --partition-name=storage
+```
+
+(`idf.py -p PORT erase-flash` wipes the whole chip, app included — only use
+that if you're reflashing anyway.)

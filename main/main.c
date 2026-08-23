@@ -13,6 +13,7 @@
 #include "esp_log.h"
 #include "esp_timer.h"
 
+#include "datalog.h"
 #include "gps.h"
 #include "lora.h"
 
@@ -29,6 +30,8 @@ void app_main(void)
 {
     gps_init();
     lora_init();
+    datalog_init();
+    datalog_dump();
 
     vTaskDelay(pdMS_TO_TICKS(500));
     ESP_LOGI(TAG, "GPS + LoRa TX test started");
@@ -50,6 +53,7 @@ void app_main(void)
                                         packet_num++, fix.lat, fix.lon);
 
             lora_send(payload, payload_len);
+            datalog_append(payload, payload_len);
             ESP_LOGI(TAG, "Sent: %s", payload);
         }
 
